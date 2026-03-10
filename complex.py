@@ -1,0 +1,6 @@
+z=complex(4,6)
+print(type(z))
+print(z)
+print(z.real)
+print(z.imag)
+print(z.conjugate())

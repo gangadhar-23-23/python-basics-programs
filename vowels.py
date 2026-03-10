@@ -1,0 +1,7 @@
+text="hello world"
+vowels="aeiouAEIOU"
+count=0
+for char in text:
+    if char in vowels:
+        count=count+1
+print("number of vowelsv is::",count)

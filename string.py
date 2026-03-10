@@ -1,0 +1,10 @@
+s="hello world"
+print(len(s))
+print(s.upper())
+print(s.lower())
+print("hello".strip())
+print(s.replace("world","python"))
+words=s.split(",")
+print(" ".join(words))
+print(s.find("world"))
+print(s.count("1"))

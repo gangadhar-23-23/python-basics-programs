@@ -1,0 +1,25 @@
+print("data types::")
+print("int")
+a=45
+print(a)
+print("float")
+a=4.58
+print(a)
+print("char")
+a='g'
+print(a)
+print("string")
+a="shiva"
+print(a)
+print("list")
+a=["apple","banana",90,190,True,9.8]
+print(a)
+print("tuple")
+a=("apple","banana",90,78,True,8.9,"ok",'k')
+print(a)
+print("set")
+a={1,2,3,5,4,7,"apple",89.98}
+print(a)
+print("dict")
+a={'name':"shiva",'age':25}
+print(a)
